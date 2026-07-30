@@ -150,12 +150,11 @@ public protocol FaceDetectionListener : AnyObject {
 }
 @_inheritsConvenienceInitializers @objc public class AccessibilityInfo : ObjectiveC.NSObject {
   @objc override dynamic public init()
-  @objc public init(isSystemAccessibilityEnabled: Swift.Bool, isConfigAccessibilityEnabled: Swift.Bool)
+  @objc public init(isSystemAccessibilityEnabled: Swift.Bool, accessibilityType: Swift.Int)
   @objc public func isSystemAccessibilityEnabled() -> Swift.Bool
   @objc public func setSystemAccessibilityEnabled(_ systemAccessibilityEnabled: Swift.Bool)
-  @objc public func isConfigAccessibilityEnabled() -> Swift.Bool
-  @objc public func setConfigAccessibilityEnabled(_ configAccessibilityEnabled: Swift.Bool)
-  @objc public func isAccessibilityEnabled() -> Swift.Bool
+  @objc public func getAccessibilityType() -> Swift.Int
+  @objc public func setAccessibilityType(_ accessibilityType: Swift.Int)
   @objc public func getCancelVerificationButtonDesc() -> Swift.String?
   @objc public func setCancelVerificationButtonDesc(_ cancelVerificationButtonDesc: Swift.String)
   @objc public func getCaptureButtonActiveDesc() -> Swift.String?

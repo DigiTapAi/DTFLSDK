@@ -375,12 +375,11 @@ extern "C" {
 SWIFT_CLASS("_TtC4DTFL17AccessibilityInfo")
 @interface AccessibilityInfo : NSObject
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
-- (nonnull instancetype)initWithIsSystemAccessibilityEnabled:(BOOL)isSystemAccessibilityEnabled isConfigAccessibilityEnabled:(BOOL)isConfigAccessibilityEnabled OBJC_DESIGNATED_INITIALIZER;
+- (nonnull instancetype)initWithIsSystemAccessibilityEnabled:(BOOL)isSystemAccessibilityEnabled accessibilityType:(NSInteger)accessibilityType OBJC_DESIGNATED_INITIALIZER;
 - (BOOL)isSystemAccessibilityEnabled SWIFT_WARN_UNUSED_RESULT;
 - (void)setSystemAccessibilityEnabled:(BOOL)systemAccessibilityEnabled;
-- (BOOL)isConfigAccessibilityEnabled SWIFT_WARN_UNUSED_RESULT;
-- (void)setConfigAccessibilityEnabled:(BOOL)configAccessibilityEnabled;
-- (BOOL)isAccessibilityEnabled SWIFT_WARN_UNUSED_RESULT;
+- (NSInteger)getAccessibilityType SWIFT_WARN_UNUSED_RESULT;
+- (void)setAccessibilityType:(NSInteger)accessibilityType;
 - (NSString * _Nullable)getCancelVerificationButtonDesc SWIFT_WARN_UNUSED_RESULT;
 - (void)setCancelVerificationButtonDesc:(NSString * _Nonnull)cancelVerificationButtonDesc;
 - (NSString * _Nullable)getCaptureButtonActiveDesc SWIFT_WARN_UNUSED_RESULT;
@@ -858,12 +857,11 @@ extern "C" {
 SWIFT_CLASS("_TtC4DTFL17AccessibilityInfo")
 @interface AccessibilityInfo : NSObject
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
-- (nonnull instancetype)initWithIsSystemAccessibilityEnabled:(BOOL)isSystemAccessibilityEnabled isConfigAccessibilityEnabled:(BOOL)isConfigAccessibilityEnabled OBJC_DESIGNATED_INITIALIZER;
+- (nonnull instancetype)initWithIsSystemAccessibilityEnabled:(BOOL)isSystemAccessibilityEnabled accessibilityType:(NSInteger)accessibilityType OBJC_DESIGNATED_INITIALIZER;
 - (BOOL)isSystemAccessibilityEnabled SWIFT_WARN_UNUSED_RESULT;
 - (void)setSystemAccessibilityEnabled:(BOOL)systemAccessibilityEnabled;
-- (BOOL)isConfigAccessibilityEnabled SWIFT_WARN_UNUSED_RESULT;
-- (void)setConfigAccessibilityEnabled:(BOOL)configAccessibilityEnabled;
-- (BOOL)isAccessibilityEnabled SWIFT_WARN_UNUSED_RESULT;
+- (NSInteger)getAccessibilityType SWIFT_WARN_UNUSED_RESULT;
+- (void)setAccessibilityType:(NSInteger)accessibilityType;
 - (NSString * _Nullable)getCancelVerificationButtonDesc SWIFT_WARN_UNUSED_RESULT;
 - (void)setCancelVerificationButtonDesc:(NSString * _Nonnull)cancelVerificationButtonDesc;
 - (NSString * _Nullable)getCaptureButtonActiveDesc SWIFT_WARN_UNUSED_RESULT;
