@@ -7308,896 +7308,896 @@
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 3842,
+      "offset": 3583,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "IntegerLiteral",
-      "offset": 3928,
+      "offset": 3669,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4138,
+      "offset": 3879,
       "length": 9,
       "value": "\"iPod5,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4188,
+      "offset": 3929,
       "length": 14,
       "value": "\"iPod Touch 5\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4214,
+      "offset": 3955,
       "length": 9,
       "value": "\"iPod7,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4264,
+      "offset": 4005,
       "length": 14,
       "value": "\"iPod Touch 6\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4290,
+      "offset": 4031,
       "length": 11,
       "value": "\"iPhone3,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4303,
+      "offset": 4044,
       "length": 11,
       "value": "\"iPhone3,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4316,
+      "offset": 4057,
       "length": 11,
       "value": "\"iPhone3,3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4340,
+      "offset": 4081,
       "length": 10,
       "value": "\"iPhone 4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4362,
+      "offset": 4103,
       "length": 11,
       "value": "\"iPhone4,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4412,
+      "offset": 4153,
       "length": 11,
       "value": "\"iPhone 4s\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4435,
+      "offset": 4176,
       "length": 11,
       "value": "\"iPhone5,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4448,
+      "offset": 4189,
       "length": 11,
       "value": "\"iPhone5,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4485,
+      "offset": 4226,
       "length": 10,
       "value": "\"iPhone 5\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4507,
+      "offset": 4248,
       "length": 11,
       "value": "\"iPhone5,3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4520,
+      "offset": 4261,
       "length": 11,
       "value": "\"iPhone5,4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4557,
+      "offset": 4298,
       "length": 11,
       "value": "\"iPhone 5c\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4580,
+      "offset": 4321,
       "length": 11,
       "value": "\"iPhone6,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4593,
+      "offset": 4334,
       "length": 11,
       "value": "\"iPhone6,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4630,
+      "offset": 4371,
       "length": 11,
       "value": "\"iPhone 5s\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4653,
+      "offset": 4394,
       "length": 11,
       "value": "\"iPhone7,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4703,
+      "offset": 4444,
       "length": 10,
       "value": "\"iPhone 6\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4725,
+      "offset": 4466,
       "length": 11,
       "value": "\"iPhone7,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4775,
+      "offset": 4516,
       "length": 15,
       "value": "\"iPhone 6 Plus\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4802,
+      "offset": 4543,
       "length": 11,
       "value": "\"iPhone8,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4852,
+      "offset": 4593,
       "length": 11,
       "value": "\"iPhone 6s\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4875,
+      "offset": 4616,
       "length": 11,
       "value": "\"iPhone8,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4925,
+      "offset": 4666,
       "length": 16,
       "value": "\"iPhone 6s Plus\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4953,
+      "offset": 4694,
       "length": 11,
       "value": "\"iPhone9,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 4966,
+      "offset": 4707,
       "length": 11,
       "value": "\"iPhone9,3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5003,
+      "offset": 4744,
       "length": 10,
       "value": "\"iPhone 7\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5025,
+      "offset": 4766,
       "length": 11,
       "value": "\"iPhone9,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5038,
+      "offset": 4779,
       "length": 11,
       "value": "\"iPhone9,4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5075,
+      "offset": 4816,
       "length": 15,
       "value": "\"iPhone 7 Plus\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5102,
+      "offset": 4843,
       "length": 11,
       "value": "\"iPhone8,4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5152,
+      "offset": 4893,
       "length": 11,
       "value": "\"iPhone SE\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5175,
+      "offset": 4916,
       "length": 12,
       "value": "\"iPhone10,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5189,
+      "offset": 4930,
       "length": 12,
       "value": "\"iPhone10,4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5225,
+      "offset": 4966,
       "length": 10,
       "value": "\"iPhone 8\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5247,
+      "offset": 4988,
       "length": 12,
       "value": "\"iPhone10,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5261,
+      "offset": 5002,
       "length": 12,
       "value": "\"iPhone10,5\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5297,
+      "offset": 5038,
       "length": 15,
       "value": "\"iPhone 8 Plus\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5324,
+      "offset": 5065,
       "length": 12,
       "value": "\"iPhone10,3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5338,
+      "offset": 5079,
       "length": 12,
       "value": "\"iPhone10,6\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5374,
+      "offset": 5115,
       "length": 10,
       "value": "\"iPhone X\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5396,
+      "offset": 5137,
       "length": 12,
       "value": "\"iPhone11,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5446,
+      "offset": 5187,
       "length": 11,
       "value": "\"iPhone XS\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5469,
+      "offset": 5210,
       "length": 12,
       "value": "\"iPhone11,4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5483,
+      "offset": 5224,
       "length": 12,
       "value": "\"iPhone11,6\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5519,
+      "offset": 5260,
       "length": 15,
       "value": "\"iPhone XS Max\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5546,
+      "offset": 5287,
       "length": 12,
       "value": "\"iPhone11,8\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5596,
+      "offset": 5337,
       "length": 11,
       "value": "\"iPhone XR\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5619,
+      "offset": 5360,
       "length": 9,
       "value": "\"iPad2,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5630,
+      "offset": 5371,
       "length": 9,
       "value": "\"iPad2,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5641,
+      "offset": 5382,
       "length": 9,
       "value": "\"iPad2,3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5652,
+      "offset": 5393,
       "length": 9,
       "value": "\"iPad2,4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5669,
+      "offset": 5410,
       "length": 8,
       "value": "\"iPad 2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5689,
+      "offset": 5430,
       "length": 9,
       "value": "\"iPad3,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5700,
+      "offset": 5441,
       "length": 9,
       "value": "\"iPad3,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5711,
+      "offset": 5452,
       "length": 9,
       "value": "\"iPad3,3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5739,
+      "offset": 5480,
       "length": 8,
       "value": "\"iPad 3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5759,
+      "offset": 5500,
       "length": 9,
       "value": "\"iPad3,4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5770,
+      "offset": 5511,
       "length": 9,
       "value": "\"iPad3,5\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5781,
+      "offset": 5522,
       "length": 9,
       "value": "\"iPad3,6\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5809,
+      "offset": 5550,
       "length": 8,
       "value": "\"iPad 4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5829,
+      "offset": 5570,
       "length": 9,
       "value": "\"iPad4,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5840,
+      "offset": 5581,
       "length": 9,
       "value": "\"iPad4,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5851,
+      "offset": 5592,
       "length": 9,
       "value": "\"iPad4,3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5879,
+      "offset": 5620,
       "length": 10,
       "value": "\"iPad Air\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5901,
+      "offset": 5642,
       "length": 9,
       "value": "\"iPad5,3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5912,
+      "offset": 5653,
       "length": 9,
       "value": "\"iPad5,4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5951,
+      "offset": 5692,
       "length": 12,
       "value": "\"iPad Air 2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5975,
+      "offset": 5716,
       "length": 10,
       "value": "\"iPad6,11\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 5987,
+      "offset": 5728,
       "length": 10,
       "value": "\"iPad6,12\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6025,
+      "offset": 5766,
       "length": 8,
       "value": "\"iPad 5\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6045,
+      "offset": 5786,
       "length": 9,
       "value": "\"iPad7,5\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6056,
+      "offset": 5797,
       "length": 9,
       "value": "\"iPad7,6\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6095,
+      "offset": 5836,
       "length": 8,
       "value": "\"iPad 6\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6115,
+      "offset": 5856,
       "length": 9,
       "value": "\"iPad2,5\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6126,
+      "offset": 5867,
       "length": 9,
       "value": "\"iPad2,6\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6137,
+      "offset": 5878,
       "length": 9,
       "value": "\"iPad2,7\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6165,
+      "offset": 5906,
       "length": 11,
       "value": "\"iPad Mini\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6188,
+      "offset": 5929,
       "length": 9,
       "value": "\"iPad4,4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6199,
+      "offset": 5940,
       "length": 9,
       "value": "\"iPad4,5\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6210,
+      "offset": 5951,
       "length": 9,
       "value": "\"iPad4,6\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6238,
+      "offset": 5979,
       "length": 13,
       "value": "\"iPad Mini 2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6263,
+      "offset": 6004,
       "length": 9,
       "value": "\"iPad4,7\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6274,
+      "offset": 6015,
       "length": 9,
       "value": "\"iPad4,8\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6285,
+      "offset": 6026,
       "length": 9,
       "value": "\"iPad4,9\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6313,
+      "offset": 6054,
       "length": 13,
       "value": "\"iPad Mini 3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6338,
+      "offset": 6079,
       "length": 9,
       "value": "\"iPad5,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6349,
+      "offset": 6090,
       "length": 9,
       "value": "\"iPad5,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6388,
+      "offset": 6129,
       "length": 13,
       "value": "\"iPad Mini 4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6413,
+      "offset": 6154,
       "length": 9,
       "value": "\"iPad6,3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6424,
+      "offset": 6165,
       "length": 9,
       "value": "\"iPad6,4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6463,
+      "offset": 6204,
       "length": 21,
       "value": "\"iPad Pro (9.7-inch)\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6496,
+      "offset": 6237,
       "length": 9,
       "value": "\"iPad6,7\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6507,
+      "offset": 6248,
       "length": 9,
       "value": "\"iPad6,8\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6546,
+      "offset": 6287,
       "length": 22,
       "value": "\"iPad Pro (12.9-inch)\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6580,
+      "offset": 6321,
       "length": 9,
       "value": "\"iPad7,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6591,
+      "offset": 6332,
       "length": 9,
       "value": "\"iPad7,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6630,
+      "offset": 6371,
       "length": 39,
       "value": "\"iPad Pro (12.9-inch) (2nd generation)\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6681,
+      "offset": 6422,
       "length": 9,
       "value": "\"iPad7,3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6692,
+      "offset": 6433,
       "length": 9,
       "value": "\"iPad7,4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6731,
+      "offset": 6472,
       "length": 22,
       "value": "\"iPad Pro (10.5-inch)\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6765,
+      "offset": 6506,
       "length": 9,
       "value": "\"iPad8,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6776,
+      "offset": 6517,
       "length": 9,
       "value": "\"iPad8,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6787,
+      "offset": 6528,
       "length": 9,
       "value": "\"iPad8,3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6798,
+      "offset": 6539,
       "length": 9,
       "value": "\"iPad8,4\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6815,
+      "offset": 6556,
       "length": 20,
       "value": "\"iPad Pro (11-inch)\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6847,
+      "offset": 6588,
       "length": 9,
       "value": "\"iPad8,5\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6858,
+      "offset": 6599,
       "length": 9,
       "value": "\"iPad8,6\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6869,
+      "offset": 6610,
       "length": 9,
       "value": "\"iPad8,7\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6880,
+      "offset": 6621,
       "length": 9,
       "value": "\"iPad8,8\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6897,
+      "offset": 6638,
       "length": 39,
       "value": "\"iPad Pro (12.9-inch) (3rd generation)\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6948,
+      "offset": 6689,
       "length": 12,
       "value": "\"AppleTV5,3\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 6998,
+      "offset": 6739,
       "length": 10,
       "value": "\"Apple TV\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 7020,
+      "offset": 6761,
       "length": 12,
       "value": "\"AppleTV6,2\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 7070,
+      "offset": 6811,
       "length": 13,
       "value": "\"Apple TV 4K\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 7095,
+      "offset": 6836,
       "length": 19,
       "value": "\"AudioAccessory1,1\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 7145,
+      "offset": 6886,
       "length": 9,
       "value": "\"HomePod\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 7166,
+      "offset": 6907,
       "length": 6,
       "value": "\"i386\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 7174,
+      "offset": 6915,
       "length": 8,
       "value": "\"x86_64\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 7216,
+      "offset": 6957,
       "length": 104,
       "value": "\"Simulator \""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 7279,
+      "offset": 7020,
       "length": 28,
       "value": "\"SIMULATOR_MODEL_IDENTIFIER\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 7312,
+      "offset": 7053,
       "length": 5,
       "value": "\"iOS\""
     },
     {
       "filePath": "\/Users\/saikiran\/Documents\/Products\/FL\/IOS\/FL-IOS-SDK\/DTFL\/DTFL\/Utils\/CommonUtils.swift",
       "kind": "StringLiteral",
-      "offset": 7319,
+      "offset": 7060,
       "length": 1,
       "value": "\"\""
     },
